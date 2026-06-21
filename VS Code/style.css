@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8fafc;
+    color:#1e293b;
+}
+
+/* HEADER */
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    background:rgba(15,23,42,.95);
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:1.6rem;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#3b82f6;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:120px 10%;
+    background:
+    linear-gradient(
+        rgba(15,23,42,.85),
+        rgba(37,99,235,.75)
+    ),
+    url("https://images.unsplash.com/photo-1585435557343-3b092031a831?q=80&w=1600");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:900px;
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin-bottom:40px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    background:#3b82f6;
+    color:white;
+    padding:15px 40px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 25px rgba(59,130,246,.4);
+}
+
+/* SECCIONES */
+
+section{
+    padding:100px 10%;
+}
+
+section h2{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+    color:#0f172a;
+}
+
+/* BENEFICIOS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:35px;
+    transition:.4s;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+/* DASHBOARD */
+
+#dashboard{
+    background:white;
+    text-align:center;
+}
+
+#dashboard img{
+    width:100%;
+    max-width:1100px;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+    transition:.4s;
+}
+
+#dashboard img:hover{
+    transform:scale(1.02);
+}
+
+#dashboard p{
+    margin-top:30px;
+    font-size:1.1rem;
+}
+
+/* ALGORITMOS */
+
+.algoritmos-container{
+    display:flex;
+    gap:40px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.algoritmo{
+    background:white;
+    width:350px;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.algoritmo h3{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.algoritmo li{
+    margin-bottom:12px;
+}
+
+/* DATASET */
+
+.dataset-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.dataset-grid span{
+    background:linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8);
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.dataset-grid span:hover{
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:60px;
+}
+
+footer h3{
+    margin-bottom:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:2.4rem;
+    }
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+}
